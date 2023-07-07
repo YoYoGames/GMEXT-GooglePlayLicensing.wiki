@@ -38,4 +38,4 @@ Note that once you publish the Alpha/Test build, it can take a few hours for it 
 
 > **:information_source: NOTE**
 >
->  If you still get the licensing warning message, make sure that the email used to register the device is part of the defined **Testers** (as a developer your email should be automatically added, see [Setting Up the Testing Environment](https://developer.android.com/google/play/licensing/setting-up#test-env)
+>  If you still get the licensing warning message, make sure that the email used to register the device is part of the defined **Testers** (as a developer your email should be automatically added, see [Setting Up the Testing Environment](https://developer.android.com/google/play/licensing/setting-up#test-env)).
