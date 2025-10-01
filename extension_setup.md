@@ -1,6 +1,6 @@
 This extension provides no in-game functions and only requires some initial setup. To correctly set up your game please follow these steps:
 
-1. Check the [Extension Options Guide](extension_options.md) to check how the extension needs to be setup.
+1. Check the [Extension Options Guide](extension_options) to check how the extension needs to be setup.
 
 > [!WARNING]
 >
